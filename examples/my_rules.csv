@@ -1,0 +1,2 @@
+priority,category,match,pattern,direction,min_amount,max_amount
+5,Home Repairs,contains,HARDWARE,debit,,
